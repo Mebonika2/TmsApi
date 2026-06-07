@@ -1,0 +1,8 @@
+### First enrollment
+POST http://localhost:5145/test/enroll/S-001/CS-101
+
+### Duplicate enrollment
+POST http://localhost:5145/test/enroll/S-001/CS-101
+
+### Get non-existent
+GET http://localhost:5145/test/enrollment/notexist
